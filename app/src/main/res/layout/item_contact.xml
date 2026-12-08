@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One emergency contact. The row opens the editor; the green button calls. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:descendantFocusability="blocksDescendants"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/card_padding">
+
+    <ImageView
+        android:layout_width="@dimen/icon_badge"
+        android:layout_height="@dimen/icon_badge"
+        android:background="@drawable/bg_icon_badge"
+        android:importantForAccessibility="no"
+        android:padding="12dp"
+        android:src="@drawable/ic_contacts"
+        android:tint="?attr/dtPrimary" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/contact_name"
+            style="@style/DT.Heading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/contact_relationship"
+            style="@style/DT.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/contact_phone"
+            style="@style/DT.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textDirection="ltr" />
+
+        <TextView
+            android:id="@+id/contact_threshold"
+            style="@style/DT.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="@dimen/text_small" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/contact_call"
+        android:layout_width="@dimen/button_height"
+        android:layout_height="@dimen/button_height"
+        android:background="@drawable/bg_button_taken"
+        android:src="@drawable/ic_phone"
+        android:tint="?attr/dtOnStatus" />
+</LinearLayout>

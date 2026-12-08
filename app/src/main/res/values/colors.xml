@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand (also used for notifications and the launcher icon) -->
+    <color name="brand_primary">#0B6E5F</color>
+    <color name="brand_danger">#C62828</color>
+    <color name="launcher_background">#0B6E5F</color>
+    <color name="launcher_pill_light">#FFFFFF</color>
+    <color name="launcher_pill_dark">#A7F3D0</color>
+
+    <!-- Normal theme: calm, light, text contrast 7:1 or better -->
+    <color name="light_background">#F3F6F5</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_surface_stroke">#D3DDDA</color>
+    <color name="light_text_primary">#16211E</color>
+    <color name="light_text_secondary">#45524E</color>
+    <color name="light_primary">#0B6E5F</color>
+    <color name="light_on_primary">#FFFFFF</color>
+    <color name="light_primary_soft">#DDEFEB</color>
+    <color name="light_taken">#1B7A3A</color>
+    <color name="light_skipped">#5C6966</color>
+    <color name="light_missed">#B3261E</color>
+    <color name="light_due">#965A00</color>
+    <color name="light_on_status">#FFFFFF</color>
+    <color name="light_danger">#C62828</color>
+    <color name="light_on_danger">#FFFFFF</color>
+    <color name="light_banner">#FFF3D6</color>
+    <color name="light_on_banner">#4A3300</color>
+
+    <!-- High-contrast theme: black background, white text, yellow accents -->
+    <color name="hc_background">#000000</color>
+    <color name="hc_surface">#000000</color>
+    <color name="hc_surface_stroke">#FFFFFF</color>
+    <color name="hc_text_primary">#FFFFFF</color>
+    <color name="hc_text_secondary">#F0F0F0</color>
+    <color name="hc_primary">#FFE14D</color>
+    <color name="hc_on_primary">#000000</color>
+    <color name="hc_primary_soft">#332D00</color>
+    <color name="hc_taken">#5CFF7A</color>
+    <color name="hc_skipped">#DADADA</color>
+    <color name="hc_missed">#FF8A80</color>
+    <color name="hc_due">#FFE14D</color>
+    <color name="hc_on_status">#000000</color>
+    <color name="hc_danger">#FF5A4F</color>
+    <color name="hc_on_danger">#000000</color>
+    <color name="hc_banner">#FFE14D</color>
+    <color name="hc_on_banner">#000000</color>
+</resources>

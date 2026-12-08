@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- My medicines (MedicationListActivity) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/dtBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_top_bar" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/list_medications"
+            style="@style/DT.List"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TextView
+            android:id="@+id/empty_medications"
+            style="@style/DT.Empty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/medicines_empty" />
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/btn_add_medication"
+        style="@style/DT.Button.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/screen_padding"
+        android:drawableStart="@drawable/ic_add"
+        android:text="@string/action_add_medicine" />
+</LinearLayout>

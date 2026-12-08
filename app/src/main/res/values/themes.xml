@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== Normal theme ===================== -->
+    <style name="Theme.DoseTracker" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/light_primary</item>
+        <item name="android:colorPrimaryDark">@color/light_background</item>
+        <item name="android:colorAccent">@color/light_primary</item>
+        <item name="android:windowBackground">@color/light_background</item>
+        <item name="android:statusBarColor">@color/light_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/light_text_primary</item>
+        <item name="android:textColorSecondary">@color/light_text_secondary</item>
+        <item name="android:alertDialogTheme">@style/ThemeOverlay.DoseTracker.Dialog</item>
+        <item name="android:datePickerDialogTheme">@style/ThemeOverlay.DoseTracker.Dialog</item>
+        <item name="android:timePickerDialogTheme">@style/ThemeOverlay.DoseTracker.Dialog</item>
+
+        <item name="dtBackground">@color/light_background</item>
+        <item name="dtSurface">@color/light_surface</item>
+        <item name="dtSurfaceStroke">@color/light_surface_stroke</item>
+        <item name="dtTextPrimary">@color/light_text_primary</item>
+        <item name="dtTextSecondary">@color/light_text_secondary</item>
+        <item name="dtPrimary">@color/light_primary</item>
+        <item name="dtOnPrimary">@color/light_on_primary</item>
+        <item name="dtPrimarySoft">@color/light_primary_soft</item>
+        <item name="dtTaken">@color/light_taken</item>
+        <item name="dtSkipped">@color/light_skipped</item>
+        <item name="dtMissed">@color/light_missed</item>
+        <item name="dtDue">@color/light_due</item>
+        <item name="dtOnStatus">@color/light_on_status</item>
+        <item name="dtDanger">@color/light_danger</item>
+        <item name="dtOnDanger">@color/light_on_danger</item>
+        <item name="dtBanner">@color/light_banner</item>
+        <item name="dtOnBanner">@color/light_on_banner</item>
+    </style>
+
+    <style name="ThemeOverlay.DoseTracker.Dialog" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorPrimary">@color/light_primary</item>
+        <item name="android:colorAccent">@color/light_primary</item>
+        <item name="android:textColorPrimary">@color/light_text_primary</item>
+        <item name="dtTextPrimary">@color/light_text_primary</item>
+        <item name="dtSurfaceStroke">@color/light_surface_stroke</item>
+    </style>
+
+    <!-- ===================== High-contrast theme ===================== -->
+    <style name="Theme.DoseTracker.HighContrast" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/hc_primary</item>
+        <item name="android:colorPrimaryDark">@color/hc_background</item>
+        <item name="android:colorAccent">@color/hc_primary</item>
+        <item name="android:windowBackground">@color/hc_background</item>
+        <item name="android:statusBarColor">@color/hc_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/hc_text_primary</item>
+        <item name="android:textColorSecondary">@color/hc_text_secondary</item>
+        <item name="android:alertDialogTheme">@style/ThemeOverlay.DoseTracker.Dialog.HighContrast</item>
+        <item name="android:datePickerDialogTheme">@style/ThemeOverlay.DoseTracker.Dialog.HighContrast</item>
+        <item name="android:timePickerDialogTheme">@style/ThemeOverlay.DoseTracker.Dialog.HighContrast</item>
+
+        <item name="dtBackground">@color/hc_background</item>
+        <item name="dtSurface">@color/hc_surface</item>
+        <item name="dtSurfaceStroke">@color/hc_surface_stroke</item>
+        <item name="dtTextPrimary">@color/hc_text_primary</item>
+        <item name="dtTextSecondary">@color/hc_text_secondary</item>
+        <item name="dtPrimary">@color/hc_primary</item>
+        <item name="dtOnPrimary">@color/hc_on_primary</item>
+        <item name="dtPrimarySoft">@color/hc_primary_soft</item>
+        <item name="dtTaken">@color/hc_taken</item>
+        <item name="dtSkipped">@color/hc_skipped</item>
+        <item name="dtMissed">@color/hc_missed</item>
+        <item name="dtDue">@color/hc_due</item>
+        <item name="dtOnStatus">@color/hc_on_status</item>
+        <item name="dtDanger">@color/hc_danger</item>
+        <item name="dtOnDanger">@color/hc_on_danger</item>
+        <item name="dtBanner">@color/hc_banner</item>
+        <item name="dtOnBanner">@color/hc_on_banner</item>
+    </style>
+
+    <style name="ThemeOverlay.DoseTracker.Dialog.HighContrast" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorPrimary">@color/hc_primary</item>
+        <item name="android:colorAccent">@color/hc_primary</item>
+        <item name="android:textColorPrimary">@color/hc_text_primary</item>
+        <item name="dtTextPrimary">@color/hc_text_primary</item>
+        <item name="dtSurfaceStroke">@color/hc_surface_stroke</item>
+    </style>
+</resources>

@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings (SettingsActivity) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/dtBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_padding"
+            android:paddingEnd="@dimen/screen_padding"
+            android:paddingBottom="24dp">
+
+            <!-- Account -->
+            <TextView
+                style="@style/DT.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_account" />
+
+            <LinearLayout
+                style="@style/DT.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_account"
+                    style="@style/DT.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <Switch
+                    android:id="@+id/switch_require_pin"
+                    style="@style/DT.Switch"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/setting_require_pin" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_change_name"
+                        style="@style/DT.Button.Outline"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/touch_target"
+                        android:text="@string/action_change_name" />
+
+                    <Button
+                        android:id="@+id/btn_change_pin"
+                        style="@style/DT.Button.Outline"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/touch_target"
+                        android:text="@string/action_change_pin" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_log_out"
+                    style="@style/DT.Button.DangerOutline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:minHeight="@dimen/touch_target"
+                    android:text="@string/action_log_out" />
+
+                <Button
+                    android:id="@+id/btn_delete_account"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:minHeight="@dimen/touch_target"
+                    android:stateListAnimator="@null"
+                    android:text="@string/action_delete_account"
+                    android:textAllCaps="false"
+                    android:textColor="?attr/dtMissed"
+                    android:textSize="@dimen/text_body" />
+            </LinearLayout>
+
+            <!-- Language -->
+            <TextView
+                style="@style/DT.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/settings_language" />
+
+            <RadioGroup
+                android:id="@+id/language_group"
+                style="@style/DT.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/lang_option_system"
+                    style="@style/DT.Radio"
+                    android:text="@string/language_system" />
+
+                <RadioButton
+                    android:id="@+id/lang_option_en"
+                    style="@style/DT.Radio"
+                    android:text="@string/lang_english_native" />
+
+                <RadioButton
+                    android:id="@+id/lang_option_ar"
+                    style="@style/DT.Radio"
+                    android:text="@string/lang_arabic_native" />
+            </RadioGroup>
+
+            <!-- Display -->
+            <TextView
+                style="@style/DT.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/settings_display" />
+
+            <LinearLayout
+                style="@style/DT.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <Switch
+                    android:id="@+id/switch_large_text"
+                    style="@style/DT.Switch"
+                    android:text="@string/setting_large_text" />
+
+                <TextView
+                    style="@style/DT.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_large_text_help"
+                    android:textSize="@dimen/text_small" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp"
+                    android:background="?attr/dtSurfaceStroke" />
+
+                <Switch
+                    android:id="@+id/switch_high_contrast"
+                    style="@style/DT.Switch"
+                    android:text="@string/setting_high_contrast" />
+
+                <TextView
+                    style="@style/DT.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_high_contrast_help"
+                    android:textSize="@dimen/text_small" />
+            </LinearLayout>
+
+            <!-- Voice -->
+            <TextView
+                style="@style/DT.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/settings_voice" />
+
+            <LinearLayout
+                style="@style/DT.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <Switch
+                    android:id="@+id/switch_speak"
+                    style="@style/DT.Switch"
+                    android:text="@string/setting_speak" />
+
+                <TextView
+                    style="@style/DT.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_speak_help"
+                    android:textSize="@dimen/text_small" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_test_voice"
+                        style="@style/DT.Button.Outline"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:drawableStart="@drawable/ic_volume"
+                        android:minHeight="@dimen/touch_target"
+                        android:text="@string/action_test_voice" />
+
+                    <Button
+                        android:id="@+id/btn_install_voice"
+                        style="@style/DT.Button.Outline"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/touch_target"
+                        android:text="@string/action_install_voice" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Reminders -->
+            <TextView
+                style="@style/DT.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/settings_reminders" />
+
+            <LinearLayout
+                style="@style/DT.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_reminder_status"
+                    style="@style/DT.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btn_test_reminder"
+                    style="@style/DT.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/action_test_reminder" />
+
+                <Button
+                    android:id="@+id/btn_exact_alarms"
+                    style="@style/DT.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/action_allow_exact"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btn_notification_settings"
+                    style="@style/DT.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/action_notification_settings" />
+            </LinearLayout>
+
+            <!-- About -->
+            <TextView
+                style="@style/DT.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/settings_about" />
+
+            <TextView
+                android:id="@+id/text_about"
+                style="@style/DT.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="?attr/dtTextPrimary"
+                android:textSize="@dimen/text_body" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

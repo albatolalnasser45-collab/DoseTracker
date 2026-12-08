@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thicker coloured border while the field has focus -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/dtSurface" />
+            <stroke android:width="3dp" android:color="?attr/dtPrimary" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/dtSurface" />
+            <stroke android:width="2dp" android:color="?attr/dtSurfaceStroke" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</selector>

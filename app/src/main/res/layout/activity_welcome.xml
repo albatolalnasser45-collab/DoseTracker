@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- First launch / sign up (WelcomeActivity) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/dtBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Shown only when this form is opened from the account screen -->
+        <Button
+            android:id="@+id/welcome_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:layout_marginBottom="8dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:drawableStart="@drawable/ic_arrow_back"
+            android:drawablePadding="8dp"
+            android:drawableTint="?attr/dtTextPrimary"
+            android:minHeight="@dimen/touch_target"
+            android:stateListAnimator="@null"
+            android:text="@string/cd_back"
+            android:textAllCaps="false"
+            android:textColor="?attr/dtTextPrimary"
+            android:textSize="@dimen/text_body"
+            android:visibility="gone" />
+
+        <!-- Language choice: always shown in its own language -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/lang_en"
+                style="@style/DT.Button.Outline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/lang_english_native" />
+
+            <Button
+                android:id="@+id/lang_ar"
+                style="@style/DT.Button.Outline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/lang_arabic_native" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="104dp"
+            android:layout_height="104dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="28dp"
+            android:importantForAccessibility="no"
+            android:src="@mipmap/ic_launcher" />
+
+        <TextView
+            style="@style/DT.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/welcome_title" />
+
+        <TextView
+            style="@style/DT.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/welcome_subtitle" />
+
+        <TextView
+            style="@style/DT.Label"
+            android:layout_marginTop="28dp"
+            android:labelFor="@+id/welcome_name"
+            android:text="@string/label_your_name" />
+
+        <EditText
+            android:id="@+id/welcome_name"
+            style="@style/DT.Input"
+            android:hint="@string/hint_your_name"
+            android:imeOptions="actionNext"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLength="40" />
+
+        <TextView
+            style="@style/DT.Label"
+            android:labelFor="@+id/welcome_pin"
+            android:text="@string/label_create_pin" />
+
+        <EditText
+            android:id="@+id/welcome_pin"
+            style="@style/DT.Input.Pin"
+            android:imeOptions="actionNext" />
+
+        <TextView
+            style="@style/DT.Label"
+            android:labelFor="@+id/welcome_pin_confirm"
+            android:text="@string/label_confirm_pin" />
+
+        <EditText
+            android:id="@+id/welcome_pin_confirm"
+            style="@style/DT.Input.Pin"
+            android:imeOptions="actionDone" />
+
+        <Switch
+            android:id="@+id/welcome_require_pin"
+            style="@style/DT.Switch"
+            android:layout_marginTop="20dp"
+            android:checked="true"
+            android:text="@string/setting_require_pin" />
+
+        <TextView
+            style="@style/DT.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/welcome_privacy"
+            android:textSize="@dimen/text_small" />
+
+        <Button
+            android:id="@+id/welcome_start"
+            style="@style/DT.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/action_create_account" />
+    </LinearLayout>
+</ScrollView>

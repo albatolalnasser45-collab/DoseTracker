@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One dose on the Today timeline: time | line + dot | card -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingEnd="@dimen/screen_padding">
+
+    <TextView
+        android:id="@+id/dose_time"
+        android:layout_width="@dimen/timeline_time_width"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:importantForAccessibility="no"
+        android:paddingTop="22dp"
+        android:textColor="?attr/dtTextPrimary"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <!-- Timeline: line above, status dot, line below (lines join between rows) -->
+    <LinearLayout
+        android:layout_width="@dimen/timeline_line_width"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:importantForAccessibility="noHideDescendants"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/line_top"
+            android:layout_width="2dp"
+            android:layout_height="24dp"
+            android:background="?attr/dtSurfaceStroke" />
+
+        <View
+            android:id="@+id/dose_dot"
+            android:layout_width="@dimen/timeline_dot"
+            android:layout_height="@dimen/timeline_dot" />
+
+        <View
+            android:id="@+id/line_bottom"
+            android:layout_width="2dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="?attr/dtSurfaceStroke" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/dose_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:id="@+id/dose_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/dose_pill"
+                android:layout_width="@dimen/pill_avatar"
+                android:layout_height="@dimen/pill_avatar"
+                android:importantForAccessibility="no"
+                android:padding="11dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:importantForAccessibility="noHideDescendants"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/dose_name"
+                    style="@style/DT.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/dose_dosage"
+                    style="@style/DT.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/dose_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textSize="@dimen/text_small"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/dose_critical"
+                    style="@style/DT.Tag.Critical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tag_critical"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Answer buttons (hidden once the dose is taken or skipped) -->
+        <LinearLayout
+            android:id="@+id/dose_actions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/dose_btn_taken"
+                style="@style/DT.Button.Taken"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:focusable="false"
+                android:minHeight="@dimen/touch_target"
+                android:minWidth="0dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="@string/action_taken" />
+
+            <Button
+                android:id="@+id/dose_btn_skip"
+                style="@style/DT.Button.Outline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:focusable="false"
+                android:minHeight="@dimen/touch_target"
+                android:minWidth="0dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="@string/action_skip" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/dose_btn_undo"
+            style="@style/DT.Button.Outline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="10dp"
+            android:focusable="false"
+            android:minHeight="48dp"
+            android:text="@string/action_undo"
+            android:textSize="@dimen/text_small"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

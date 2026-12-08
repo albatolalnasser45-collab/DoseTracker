@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Closed state of a Spinner: looks like an input box with a down arrow -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/text1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:drawableEnd="@drawable/ic_expand"
+    android:drawableTint="?attr/dtTextSecondary"
+    android:ellipsize="end"
+    android:gravity="start|center_vertical"
+    android:maxLines="1"
+    android:minHeight="@dimen/input_height"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:textColor="?attr/dtTextPrimary"
+    android:textSize="@dimen/text_button" />

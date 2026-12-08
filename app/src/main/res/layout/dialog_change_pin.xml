@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Form inside the "Change PIN" dialog (SettingsActivity) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/dialog_padding"
+    android:paddingTop="8dp"
+    android:paddingEnd="@dimen/dialog_padding">
+
+    <TextView
+        style="@style/DT.Label"
+        android:layout_marginTop="4dp"
+        android:labelFor="@+id/pin_current"
+        android:text="@string/label_current_pin" />
+
+    <EditText
+        android:id="@+id/pin_current"
+        style="@style/DT.Input.Pin"
+        android:imeOptions="actionNext" />
+
+    <TextView
+        style="@style/DT.Label"
+        android:labelFor="@+id/pin_new"
+        android:text="@string/label_new_pin" />
+
+    <EditText
+        android:id="@+id/pin_new"
+        style="@style/DT.Input.Pin"
+        android:imeOptions="actionNext" />
+
+    <TextView
+        style="@style/DT.Label"
+        android:labelFor="@+id/pin_confirm"
+        android:text="@string/label_confirm_pin" />
+
+    <EditText
+        android:id="@+id/pin_confirm"
+        style="@style/DT.Input.Pin"
+        android:imeOptions="actionDone" />
+</LinearLayout>

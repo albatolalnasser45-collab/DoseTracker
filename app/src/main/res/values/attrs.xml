@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colour roles used by every layout. Each theme (normal / high contrast) fills them in. -->
+    <attr name="dtBackground" format="color" />
+    <attr name="dtSurface" format="color" />
+    <attr name="dtSurfaceStroke" format="color" />
+    <attr name="dtTextPrimary" format="color" />
+    <attr name="dtTextSecondary" format="color" />
+    <attr name="dtPrimary" format="color" />
+    <attr name="dtOnPrimary" format="color" />
+    <attr name="dtPrimarySoft" format="color" />
+    <attr name="dtTaken" format="color" />
+    <attr name="dtSkipped" format="color" />
+    <attr name="dtMissed" format="color" />
+    <attr name="dtDue" format="color" />
+    <attr name="dtOnStatus" format="color" />
+    <attr name="dtDanger" format="color" />
+    <attr name="dtOnDanger" format="color" />
+    <attr name="dtBanner" format="color" />
+    <attr name="dtOnBanner" format="color" />
+</resources>
